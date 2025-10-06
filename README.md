@@ -1,0 +1,2 @@
+# ftp.vidovi.ch
+Test
